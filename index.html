@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>E-Commerce Home Page</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body{
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-100">
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="bg-indigo-600 text-white p-4 shadow-lg">
+        
+        <div class="container mx-auto flex justify-between items-center">
+
+            <!-- Logo -->
+            <h1 class="text-2xl font-bold">
+                ShopEase
+            </h1>
+
+            <!-- Navigation Links -->
+            <ul class="flex gap-6 text-lg">
+                <li><a href="index.html" class="hover:text-yellow-300">Home</a></li>
+                <li><a href="products.html" class="hover:text-yellow-300">Products</a></li>
+                <li><a href="contact.html" class="hover:text-yellow-300">Contact</a></li>
+                <li><a href="about.html" class="hover:text-yellow-300">About</a></li>
+            </ul>
+
+            <!-- Cart Icon -->
+            <div class="text-2xl cursor-pointer hover:text-yellow-300">
+                <i class="fa-solid fa-cart-shopping"></i>
+            </div>
+
+        </div>
+    </nav>
+
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section class="bg-indigo-500 text-white text-center py-20 px-5">
+
+        <h2 class="text-5xl font-bold mb-6">
+            Welcome to ShopEase
+        </h2>
+
+        <p class="text-xl mb-8">
+            Your one-stop destination for amazing products
+        </p>
+
+        <button
+        onclick="openModal()"
+        class="bg-yellow-400 text-black px-8 py-3 rounded-lg text-lg font-semibold hover:bg-yellow-300 transition">
+
+            Shop Now
+
+        </button>
+
+    </section>
+
+
+    <!-- ================= SVG WAVE ================= -->
+
+    <div>
+        <svg xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 1440 320">
+
+            <path fill="#6366f1"
+            fill-opacity="1"
+
+            d="M0,224L60,202.7C120,181,240,139,360,133.3C480,128,600,160,720,181.3C840,203,960,213,1080,197.3C1200,181,1320,139,1380,117.3L1440,96L1440,0L1380,0C1320,0,1200,0,1080,0C960,0,840,0,720,0C600,0,480,0,360,0C240,0,120,0,60,0L0,0Z">
+
+            </path>
+
+        </svg>
+    </div>
+
+
+    <!-- ================= FEATURED PRODUCTS ================= -->
+
+    <section class="py-16 px-5">
+
+        <h2 class="text-4xl font-bold text-center mb-12">
+            Featured Products
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+
+            <!-- Product Card 1 -->
+            <div class="bg-white p-6 rounded-xl shadow-lg card-hover">
+
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff"
+                class="w-full h-56 object-cover rounded-lg mb-4">
+
+                <h3 class="text-2xl font-semibold mb-2">
+                    Running Shoes
+                </h3>
+
+                <p class="text-gray-600 mb-4">
+                    Comfortable and stylish sports shoes.
+                </p>
+
+                <button
+                class="bg-indigo-600 text-white px-5 py-2 rounded-lg hover:bg-indigo-500">
+
+                    Buy Now
+
+                </button>
+
+            </div>
+
+
+            <!-- Product Card 2 -->
+            <div class="bg-white p-6 rounded-xl shadow-lg card-hover">
+
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30"
+                class="w-full h-56 object-cover rounded-lg mb-4">
+
+                <h3 class="text-2xl font-semibold mb-2">
+                    Smart Watch
+                </h3>
+
+                <p class="text-gray-600 mb-4">
+                    Modern smartwatch with health tracking.
+                </p>
+
+                <button
+                class="bg-indigo-600 text-white px-5 py-2 rounded-lg hover:bg-indigo-500">
+
+                    Buy Now
+
+                </button>
+
+            </div>
+
+
+            <!-- Product Card 3 -->
+            <div class="bg-white p-6 rounded-xl shadow-lg card-hover">
+
+                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+                class="w-full h-56 object-cover rounded-lg mb-4">
+
+                <h3 class="text-2xl font-semibold mb-2">
+                    Smartphone
+                </h3>
+
+                <p class="text-gray-600 mb-4">
+                    Latest smartphone with premium features.
+                </p>
+
+                <button
+                class="bg-indigo-600 text-white px-5 py-2 rounded-lg hover:bg-indigo-500">
+
+                    Buy Now
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= OFFER SECTION ================= -->
+
+    <section class="bg-white py-16 px-5">
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10 text-center">
+
+            <!-- Offer 1 -->
+            <div>
+
+                <i class="fa-solid fa-truck-fast text-5xl text-indigo-600 mb-4"></i>
+
+                <h3 class="text-2xl font-semibold mb-2">
+                    Free Delivery
+                </h3>
+
+                <p>
+                    Free shipping on all orders above ₹999.
+                </p>
+
+            </div>
+
+
+            <!-- Offer 2 -->
+            <div>
+
+                <i class="fa-solid fa-credit-card text-5xl text-indigo-600 mb-4"></i>
+
+                <h3 class="text-2xl font-semibold mb-2">
+                    Secure Payment
+                </h3>
+
+                <p>
+                    Safe and secure payment options available.
+                </p>
+
+            </div>
+
+
+            <!-- Offer 3 -->
+            <div>
+
+                <i class="fa-solid fa-headset text-5xl text-indigo-600 mb-4"></i>
+
+                <h3 class="text-2xl font-semibold mb-2">
+                    24/7 Support
+                </h3>
+
+                <p>
+                    Dedicated customer support anytime.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= MODAL ================= -->
+
+    <div
+    id="myModal"
+    class="fixed inset-0 bg-black bg-opacity-50 hidden justify-center items-center">
+
+        <div class="bg-white p-10 rounded-xl text-center w-96">
+
+            <h2 class="text-3xl font-bold mb-4">
+                Welcome!
+            </h2>
+
+            <p class="mb-6">
+                Start shopping your favorite products now.
+            </p>
+
+            <button
+            onclick="closeModal()"
+            class="bg-indigo-600 text-white px-6 py-2 rounded-lg hover:bg-indigo-500">
+
+                Close
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="bg-black text-white text-center py-6">
+
+        <p>
+            © 2026 ShopEase. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script>
+
+        function openModal(){
+            document.getElementById("myModal").classList.remove("hidden");
+            document.getElementById("myModal").classList.add("flex");
+        }
+
+        function closeModal(){
+            document.getElementById("myModal").classList.remove("flex");
+            document.getElementById("myModal").classList.add("hidden");
+        }
+
+    </script>
+
+</body>
+</html>

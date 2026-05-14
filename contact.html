@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Page</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* Custom Input Focus Effect */
+        .custom-input:focus {
+            border: 2px solid #6366f1;
+            outline: none;
+            box-shadow: 0 0 10px #818cf8;
+        }
+
+        /* Button Hover Animation */
+        .submit-btn:hover {
+            transform: scale(1.05);
+            transition: 0.3s;
+        }
+
+        /* Media Query */
+        @media(max-width:768px) {
+
+            .contact-container {
+                width: 95%;
+            }
+
+            .heading-text {
+                font-size: 2rem;
+            }
+        }
+    </style>
+
+</head>
+
+<body class="bg-gray-100">
+
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="bg-indigo-600 text-white p-4 shadow-lg">
+
+        <div class="container mx-auto flex justify-between items-center">
+
+            <h1 class="text-2xl font-bold">
+                ShopEase
+            </h1>
+
+            <ul class="flex gap-6 text-lg">
+                <li><a href="index.html" class="hover:text-yellow-300">Home</a></li>
+                <li><a href="products.html" class="hover:text-yellow-300">Products</a></li>
+                <li><a href="contact.html" class="hover:text-yellow-300">Contact</a></li>
+                <li><a href="about.html" class="hover:text-yellow-300">About</a></li>
+            </ul>
+
+            <div class="text-2xl hover:text-yellow-300 cursor-pointer">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ================= CONTACT SECTION ================= -->
+
+    <section class="py-16 px-5">
+
+        <div
+            class="contact-container max-w-2xl mx-auto bg-white p-10 rounded-2xl shadow-xl">
+
+            <h2 class="heading-text text-4xl font-bold text-center mb-10">
+                Contact Us
+            </h2>
+
+            <!-- Form -->
+
+            <form id="contactForm">
+
+                <!-- Name -->
+
+                <div class="mb-6">
+
+                    <label class="block text-lg font-medium mb-2">
+                        Full Name
+                    </label>
+
+                    <input type="text"
+                        placeholder="Enter your name"
+                        class="custom-input w-full p-3 border rounded-lg">
+
+                </div>
+
+
+                <!-- Email -->
+
+                <div class="mb-6">
+
+                    <label class="block text-lg font-medium mb-2">
+                        Email Address
+                    </label>
+
+                    <input type="email"
+                        placeholder="Enter your email"
+                        class="custom-input w-full p-3 border rounded-lg">
+
+                </div>
+
+
+                <!-- Message -->
+
+                <div class="mb-6">
+
+                    <label class="block text-lg font-medium mb-2">
+                        Message
+                    </label>
+
+                    <textarea rows="5"
+                        placeholder="Enter your message"
+                        class="custom-input w-full p-3 border rounded-lg"></textarea>
+
+                </div>
+
+
+                <!-- Select -->
+
+                <div class="mb-6">
+
+                    <label class="block text-lg font-medium mb-2">
+                        Inquiry Type
+                    </label>
+
+                    <select
+                        class="custom-input w-full p-3 border rounded-lg">
+
+                        <option>Product Inquiry</option>
+                        <option>Order Issue</option>
+                        <option>Payment Issue</option>
+                        <option>General Support</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Checkbox -->
+
+                <div class="mb-6">
+
+                    <label class="block text-lg font-medium mb-3">
+                        Preferred Contact Method
+                    </label>
+
+                    <div class="flex gap-6">
+
+                        <label class="flex items-center gap-2 cursor-pointer">
+                            <input type="checkbox">
+                            Email
+                        </label>
+
+                        <label class="flex items-center gap-2 cursor-pointer">
+                            <input type="checkbox">
+                            Phone
+                        </label>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Submit Button -->
+
+                <div class="text-center">
+
+                    <button type="button"
+                        onclick="openModal()"
+                        class="submit-btn bg-indigo-600 text-white px-10 py-3 rounded-lg text-lg hover:bg-indigo-500">
+
+                        Submit
+
+                    </button>
+
+                </div>
+
+            </form>
+            
+        </div>
+
+    </section>
+
+
+    <!-- ================= MODAL ================= -->
+
+    <div id="successModal"
+        class="fixed inset-0 bg-black bg-opacity-50 hidden justify-center items-center">
+
+        <div class="bg-white p-10 rounded-xl text-center w-96">
+
+            <i class="fa-solid fa-circle-check text-green-500 text-6xl mb-4"></i>
+
+            <h2 class="text-3xl font-bold mb-4">
+                Submitted Successfully!
+            </h2>
+
+            <p class="mb-6">
+                Thank you for contacting ShopEase.
+            </p>
+
+            <button onclick="closeModal()"
+                class="bg-indigo-600 text-white px-6 py-2 rounded-lg hover:bg-indigo-500">
+
+                Close
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="bg-black text-white text-center py-6">
+
+        <p>
+            © 2026 ShopEase. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script>
+
+        function openModal() {
+
+            document.getElementById("successModal").classList.remove("hidden");
+
+            document.getElementById("successModal").classList.add("flex");
+        }
+
+        function closeModal() {
+
+            document.getElementById("successModal").classList.remove("flex");
+
+            document.getElementById("successModal").classList.add("hidden");
+        }
+
+    </script>
+
+</body>
+
+</html>
